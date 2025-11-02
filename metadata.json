@@ -1,0 +1,7 @@
+{
+  "name": "Estúdio de Locução AI",
+  "description": "Um aplicativo web para gravar, transcrever, editar e gerar locuções para comerciais usando IA com a API Gemini. Grave áudio, transcreva com Gemini 2.5 Flash, gere vozes com TTS e use o modo 'thinking' do Gemini 2.5 Pro para aprimorar roteiros.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
